@@ -4,6 +4,8 @@ Haskell Libraries
 -----------------
 * [taglib](https://hackage.haskell.org/package/taglib) - a binding for taglib library
 
+* [htaglib](https://hackage.haskell.org/package/htaglib) - higher level alternative to taglib
+
 * [idiii](https://hackage.haskell.org/package/idiii)
 
 Other Libraries
